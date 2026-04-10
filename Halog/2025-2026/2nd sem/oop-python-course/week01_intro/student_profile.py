@@ -1,0 +1,10 @@
+name_rbh = input("Enter your name: ")
+age_rbh = input("Enter your age: ")
+course_rbh = input("Enter your course: ")
+university_rbh = input("Enter your university: ")
+
+print("\n----- STUDENT PROFILE -----")
+print("Name:", name_rbh)
+print("Age:", age_rbh)
+print("Course:", course_rbh)
+print("University:", university_rbh)
